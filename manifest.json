@@ -1,10 +1,10 @@
 {
  "name": "末日农场",
- "version": "1.0.0",
+ "version": "1.1.0",
  "date": "2026-12-04",
  "minLauncher": "1.0.0",
  "launcherUrl": "https://github.com/abcnotapro2113-ux/doomsday-farm/releases",
- "base": "releases/1.0.0/game/",
+ "base": "releases/1.1.0/game/",
  "files": [
   {
    "path": "fonts/OFL.txt",
@@ -13,56 +13,90 @@
   },
   {
    "path": "fonts/fusion-pixel-12px.otf",
-   "size": 544584,
-   "sha256": "9f88a5d0016f806fbc42763104ad08fada13086445d7c1acf6be86b3ca9276e3"
+   "size": 544644,
+   "sha256": "ace70622ecb7cb67ef4ef3b1bb1bb492d50b7371bd5a4eed556f3e1204c70ed6"
   },
   {
    "path": "index.html",
-   "size": 2053,
-   "sha256": "6636209cd20f2fb825658c71e2d85ee1ca9c492df75f3daaa04f82a1f99dace6"
+   "size": 2277,
+   "sha256": "c1466acbb3ae810964e38f71bf5a8507b36699b2c1ed46c97181d2e36cf9f5ad"
   },
   {
    "path": "js/audio.js",
-   "size": 5267,
-   "sha256": "a84071cf386a56319da0187bdb7519b57ddc7029650d16f18c5b9b2f49f4231a"
+   "size": 8501,
+   "sha256": "494f34ab8019edc122769f2791620c086e44d4edf553734385bfbc1d248eb1b0"
+  },
+  {
+   "path": "js/data.js",
+   "size": 11564,
+   "sha256": "2c173d0ddbbd6428181a27b06abfbf015651b4f4d074f13a441d1d910ff06a56"
   },
   {
    "path": "js/game.js",
-   "size": 51230,
-   "sha256": "d605106b166be1d35e18ddb00e6423d39c50bb1234944e98a3c8a8f8ddd3e1cb"
+   "size": 48416,
+   "sha256": "15b977771eccec60512e035824e59ffa6692a6bb439369f97e114f97d960452a"
   },
   {
    "path": "js/render.js",
-   "size": 21408,
-   "sha256": "2fbf798082d1699156eaab2bf19259a87496b0651e8f40915aaf6bb056f30e9f"
+   "size": 24880,
+   "sha256": "992888a386da4041916baecbe5ab6b3e03e30d0c4071f81dbf73ca97c3c67997"
   },
   {
    "path": "js/sprites.js",
-   "size": 23807,
-   "sha256": "b06c5a551923364b63dd4d71b09daaa40ffee315c0f2dbc0f1ebd54fd4d79bb0"
+   "size": 37647,
+   "sha256": "cd5607e3decdfa249cc6ebcf68f3f681a9929784fa1e09fbb5e0b968e61134b3"
+  },
+  {
+   "path": "js/story.js",
+   "size": 5007,
+   "sha256": "2e21858a4d1c0b7f9fea3cf2d4ac4586b872a79433d976b829f6441504c994a1"
+  },
+  {
+   "path": "js/survivors.js",
+   "size": 18263,
+   "sha256": "e8e97a968a47ab97b2d6646aa89f6bc82a0901aac8948d25c305fa0b5a51c919"
+  },
+  {
+   "path": "js/treat.js",
+   "size": 7404,
+   "sha256": "c19cf2e56512499bfa672906f32138673f5f9d20c71f45b8af3766c22528cf6b"
   },
   {
    "path": "js/ui.js",
-   "size": 24499,
-   "sha256": "6e458875d06f2c9fe100474f00911ba6fce74af521893d07cb0be34ca098996a"
+   "size": 34813,
+   "sha256": "713ed33c3b8ae00a4b808d309ecd5829e2edd1332b25bcb3f3ea25bd737d4280"
   },
   {
    "path": "js/version.js",
    "size": 29,
-   "sha256": "cd0ff5b49b944c7213a952739029b4245e4c9f2a837415162ca45209c1e6ac61"
+   "sha256": "b34e72cf0eb5cede3a1b68c9d12d3be52cebc2fa0f13f0467fab2dacc826fc6b"
   },
   {
    "path": "js/world.js",
-   "size": 11512,
-   "sha256": "415e2686e736a6b047f84f259b99d7c9289138f92b15a38d021a0344c96ae7e2"
+   "size": 18411,
+   "sha256": "56e22108b7ea08bdc757a5b9ab57933aeea949b7977fedd7885ada0fd694908b"
   },
   {
    "path": "style.css",
-   "size": 8592,
-   "sha256": "4be92c53dd80d0bf5a41f226863766a61d65c59e38052f12a1550828f2d70434"
+   "size": 9592,
+   "sha256": "c918aa3494a745eb1e9cf9a937e3ffe4e38faeb776aab411e3c5b130f6fb9eac"
   }
  ],
  "history": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-04",
+   "notes": [
+    "地图扩大，新增 3 个小镇；民房、超市、诊所和自己的小屋都能进屋，屋里有僵尸和能翻找的家具",
+    "感染系统：被抓伤可能悄悄感染，潜伏后发病、尸变；去医院定期检查，打针或驱逐",
+    "医院手动治疗：拔玻璃碎片、消毒、缝合三步小游戏",
+    "新建筑：伐木场、渔夫房、木工坊、医院、宿舍、信号塔、木板墙、弩炮塔、铁丝网；建筑不会再叠在一起",
+    "幸存者伐木需要伐木场、钓鱼需要渔夫房；木材能加工成木板，还能打造砍刀、消防斧、弩",
+    "新增剧情模式（7 章）、自由模式、挑战模式（5 个挑战）",
+    "人物重画；僵尸更多，新增自爆者；钓鱼更简单；新增脚步、抛竿、收线、开门、咳嗽、鸟叫虫鸣等声音",
+    "注意：旧版存档不兼容，需要开新档"
+   ]
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-04",
