@@ -1,0 +1,78 @@
+{
+ "name": "末日农场",
+ "version": "1.0.0",
+ "date": "2026-12-04",
+ "minLauncher": "1.0.0",
+ "launcherUrl": "https://github.com/abcnotapro2113-ux/doomsday-farm/releases",
+ "base": "releases/1.0.0/game/",
+ "files": [
+  {
+   "path": "fonts/OFL.txt",
+   "size": 4418,
+   "sha256": "bc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63"
+  },
+  {
+   "path": "fonts/fusion-pixel-12px.otf",
+   "size": 544584,
+   "sha256": "9f88a5d0016f806fbc42763104ad08fada13086445d7c1acf6be86b3ca9276e3"
+  },
+  {
+   "path": "index.html",
+   "size": 2053,
+   "sha256": "6636209cd20f2fb825658c71e2d85ee1ca9c492df75f3daaa04f82a1f99dace6"
+  },
+  {
+   "path": "js/audio.js",
+   "size": 5267,
+   "sha256": "a84071cf386a56319da0187bdb7519b57ddc7029650d16f18c5b9b2f49f4231a"
+  },
+  {
+   "path": "js/game.js",
+   "size": 51230,
+   "sha256": "d605106b166be1d35e18ddb00e6423d39c50bb1234944e98a3c8a8f8ddd3e1cb"
+  },
+  {
+   "path": "js/render.js",
+   "size": 21408,
+   "sha256": "2fbf798082d1699156eaab2bf19259a87496b0651e8f40915aaf6bb056f30e9f"
+  },
+  {
+   "path": "js/sprites.js",
+   "size": 23807,
+   "sha256": "b06c5a551923364b63dd4d71b09daaa40ffee315c0f2dbc0f1ebd54fd4d79bb0"
+  },
+  {
+   "path": "js/ui.js",
+   "size": 24499,
+   "sha256": "6e458875d06f2c9fe100474f00911ba6fce74af521893d07cb0be34ca098996a"
+  },
+  {
+   "path": "js/version.js",
+   "size": 29,
+   "sha256": "cd0ff5b49b944c7213a952739029b4245e4c9f2a837415162ca45209c1e6ac61"
+  },
+  {
+   "path": "js/world.js",
+   "size": 11512,
+   "sha256": "415e2686e736a6b047f84f259b99d7c9289138f92b15a38d021a0344c96ae7e2"
+  },
+  {
+   "path": "style.css",
+   "size": 8592,
+   "sha256": "4be92c53dd80d0bf5a41f226863766a61d65c59e38052f12a1550828f2d70434"
+  }
+ ],
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-04",
+   "notes": [
+    "首个版本：白天砍树、挖矿、种田、钓鱼、搜刮废墟，招募幸存者",
+    "幸存者可以派去采集、种田、守卫，或者出门远征带回物资",
+    "夜里尸潮来袭：木栅栏、石墙、木门、箭塔、石炮塔、尖刺陷阱、火把",
+    "每守住一夜三选一强化，地图和事件每局不同，撑过 15 夜获胜",
+    "启动器自动同步更新，没网也能玩已装好的版本"
+   ]
+  }
+ ]
+}
