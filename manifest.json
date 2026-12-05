@@ -1,10 +1,10 @@
 {
  "name": "末日农场",
- "version": "1.1.0",
+ "version": "1.2.0",
  "date": "2026-12-04",
  "minLauncher": "1.0.0",
  "launcherUrl": "https://github.com/abcnotapro2113-ux/doomsday-farm/releases",
- "base": "releases/1.1.0/game/",
+ "base": "releases/1.2.0/game/",
  "files": [
   {
    "path": "fonts/OFL.txt",
@@ -18,43 +18,58 @@
   },
   {
    "path": "index.html",
-   "size": 2277,
-   "sha256": "c1466acbb3ae810964e38f71bf5a8507b36699b2c1ed46c97181d2e36cf9f5ad"
+   "size": 2642,
+   "sha256": "594cdde5a73ca414c063dda702380ae33ca6b3973c66a5a5d0ab556d3e7f470c"
   },
   {
    "path": "js/audio.js",
-   "size": 8501,
-   "sha256": "494f34ab8019edc122769f2791620c086e44d4edf553734385bfbc1d248eb1b0"
+   "size": 10962,
+   "sha256": "be8c9fa69ff90a495139f5333328c35bb78ae0ace75cdc978ed9efcdc6349db5"
+  },
+  {
+   "path": "js/cine.js",
+   "size": 24689,
+   "sha256": "d20eccdc2d60145218dc0fa78382d2f161a8c208ade89e474c132689ff997347"
   },
   {
    "path": "js/data.js",
-   "size": 11564,
-   "sha256": "2c173d0ddbbd6428181a27b06abfbf015651b4f4d074f13a441d1d910ff06a56"
+   "size": 17947,
+   "sha256": "7441782855be79e0c892f36cc6840f28c9ba94b6e5a0e9b542d54a3eb3e9e9f2"
   },
   {
    "path": "js/game.js",
-   "size": 48416,
-   "sha256": "15b977771eccec60512e035824e59ffa6692a6bb439369f97e114f97d960452a"
+   "size": 54217,
+   "sha256": "273ded820c879659db71ff4ead45b7df4c4ba30b7c3e29e92b145672799d8a90"
+  },
+  {
+   "path": "js/inv.js",
+   "size": 27328,
+   "sha256": "46e0acfc392c284ec761851adec1a4abc4d1a24676bf8710b39ccb9ad8ed207d"
   },
   {
    "path": "js/render.js",
-   "size": 24880,
-   "sha256": "992888a386da4041916baecbe5ab6b3e03e30d0c4071f81dbf73ca97c3c67997"
+   "size": 28531,
+   "sha256": "1672ff3d28507d743eb26c8fef6c9d2167479edf7135058b246baa31418c9ca9"
   },
   {
    "path": "js/sprites.js",
-   "size": 37647,
-   "sha256": "cd5607e3decdfa249cc6ebcf68f3f681a9929784fa1e09fbb5e0b968e61134b3"
+   "size": 38659,
+   "sha256": "9aaba9e81823395bf0adaba77f3206ab3153c48da63cd435bdf028a174b836eb"
+  },
+  {
+   "path": "js/sprites2.js",
+   "size": 8260,
+   "sha256": "5cee04fde1b96d14cd54168045f780ddd91a9e6e3213fa9001f4cd48de516c16"
   },
   {
    "path": "js/story.js",
-   "size": 5007,
-   "sha256": "2e21858a4d1c0b7f9fea3cf2d4ac4586b872a79433d976b829f6441504c994a1"
+   "size": 24656,
+   "sha256": "574832ab975ff5513626fade258bd8fe091a06cfe49acfee7c18eee9cd2ba5c8"
   },
   {
    "path": "js/survivors.js",
-   "size": 18263,
-   "sha256": "e8e97a968a47ab97b2d6646aa89f6bc82a0901aac8948d25c305fa0b5a51c919"
+   "size": 18312,
+   "sha256": "bfde563d7101d039b766feaf5bbc1cd0eb2b7653f3bdeb32ece802d32ec6c8ef"
   },
   {
    "path": "js/treat.js",
@@ -63,26 +78,39 @@
   },
   {
    "path": "js/ui.js",
-   "size": 34813,
-   "sha256": "713ed33c3b8ae00a4b808d309ecd5829e2edd1332b25bcb3f3ea25bd737d4280"
+   "size": 41190,
+   "sha256": "af5016d25eb77fab47f1c389d98c55ad1b3577a7c72e7b1352aa3891b900399b"
   },
   {
    "path": "js/version.js",
    "size": 29,
-   "sha256": "b34e72cf0eb5cede3a1b68c9d12d3be52cebc2fa0f13f0467fab2dacc826fc6b"
+   "sha256": "783d6908e2205185098f8843807084eb553bdaf51a1d8f36f20bfca06b92406c"
   },
   {
    "path": "js/world.js",
-   "size": 18411,
-   "sha256": "56e22108b7ea08bdc757a5b9ab57933aeea949b7977fedd7885ada0fd694908b"
+   "size": 18613,
+   "sha256": "81fe45375a3e5f0b5103df892b67a826462a81b1bf10c91c5cd9475c2b3ad316"
   },
   {
    "path": "style.css",
-   "size": 9592,
-   "sha256": "c918aa3494a745eb1e9cf9a937e3ffe4e38faeb776aab411e3c5b130f6fb9eac"
+   "size": 12161,
+   "sha256": "16217066d97ee6fce17a37116f211465e61619c54cc6b2f87f02085706a222d6"
   }
  ],
  "history": [
+  {
+   "version": "1.2.0",
+   "date": "2026-12-04",
+   "notes": [
+    "剧情模式加长：新增第二关「坠落」——救援直升机坠毁，护送机长、打败变异机长、找燃油、接线修直升机，最后乘直升机离开",
+    "新增过场动画：病毒的来历（冷链车泄漏）、第一次看到僵尸、第一夜、修好收音机、找到林医生、信号塔点亮、直升机坠毁、机长变异、结局",
+    "剧情对话和过场有中文语音（用电脑自带的中文语音包），菜单里可以关掉",
+    "新增底部工具栏：数字键/滚轮换工具，锄头开垦耕地，药品和食物一键使用；可选自动换工具",
+    "新增背包：野外捡的东西装进格子背包，背包会满，回营地自动卸货；木工坊能做更大的背包",
+    "搜刮变成小游戏：擦开杂物找东西、小心碎玻璃、把物品拖进背包；搜刮时游戏不暂停",
+    "僵尸尸体可以搜（有的会装死）；新增撬保险柜、接线两个小游戏；关卡选择（通关第一关解锁第二关）"
+   ]
+  },
   {
    "version": "1.1.0",
    "date": "2026-12-04",
