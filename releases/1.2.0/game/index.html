@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>末日农场</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud" class="hidden">
+  <div id="topL" class="z">
+    <div class="panel stats">
+      <div class="bar-row" title="你的生命"><img data-ic="heart"><div class="bar"><i id="hpFill"></i><span id="hpTxt"></span></div></div>
+      <div class="bar-row" title="小屋生命：被摧毁就失败"><img data-ic="house"><div class="bar core"><i id="coreFill"></i><span id="coreTxt"></span></div></div>
+      <div class="mini-row"><span title="幸存者 / 床位"><img data-ic="person"><b id="survTxt">0</b></span><span title="击杀"><img data-ic="skull"><b id="killTxt">0</b></span></div><div class="wpn" id="wpnTxt"></div>
+    </div>
+    <div id="objectives" class="panel hidden"></div>
+  </div>
+  <div id="topR" class="z">
+    <div class="panel clock">
+      <div id="dayTxt">第 1 天</div>
+      <div class="clock-row"><img id="phaseIc" data-ic="sun"><span id="clockTxt">06:00</span></div>
+      <div id="phaseTxt"></div>
+      <div id="dirTxt"></div>
+    </div>
+    <div class="panel res" id="resBox"></div>
+    <div class="panel mapbox"><canvas id="minimap" width="160" height="160"></canvas></div>
+  </div>
+  <div id="log" class="z"></div>
+  <div id="bottom" class="z"></div>
+  <div id="banner"></div>
+  <div id="toast"></div>
+</div>
+<div id="title" class="hidden">
+  <div class="title-box z">
+    <div class="logo">末日农场</div>
+    <div class="sub">种田 · 钓鱼 · 搜刮 · 招募幸存者 · 抵御尸潮</div>
+    <div id="titleBtns"></div>
+    <div id="bestTxt"></div>
+  </div>
+  <div id="verTxt"></div>
+</div>
+<div id="lootBox" class="panel hidden"><div id="ltTitle" class="lt-title"></div><div class="lt-body"><div id="ltLeft" class="hidden"></div><canvas id="ltC"></canvas></div><div id="ltHint" class="lt-hint"></div><div id="ltBtns" class="row-btns"></div></div>
+<div id="modal" class="hidden"><div id="modalBox" class="panel big z"></div></div>
+<script src="js/version.js"></script>
+<script src="js/data.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/sprites2.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/world.js"></script>
+<script src="js/game.js"></script>
+<script src="js/survivors.js"></script>
+<script src="js/inv.js"></script>
+<script src="js/story.js"></script>
+<script src="js/cine.js"></script>
+<script src="js/treat.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
